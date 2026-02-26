@@ -1,0 +1,5 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { height: 100%; }
+body { background: #0a0a0f; color: #8ab88a; font-family: 'Share Tech Mono', monospace; }
+::-webkit-scrollbar { width: 3px; height: 3px; background: #050508; }
+::-webkit-scrollbar-thumb { background: rgba(0, 255, 65, 0.15); border-radius: 2px; }
